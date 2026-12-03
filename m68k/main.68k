@@ -12010,7 +12010,7 @@ loc_00f4f8:
 	include "course/US/H18/layout.68k"
 
 ;xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
-	include "course/AU/H1/layout.68k"
+	include "course/BR/H1/layout.68k";BRAZIL testing - was AU/H1
 	include "course/AU/H2/layout.68k"
 	include "course/AU/H3/layout.68k"
 	include "course/AU/H4/layout.68k"
